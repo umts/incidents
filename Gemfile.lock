@@ -254,7 +254,7 @@ GEM
     paper_trail (17.1.0)
       activerecord (>= 7.1)
       request_store (~> 1.4)
-    parallel (2.3.1)
+    parallel (2.4.0)
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
@@ -386,11 +386,11 @@ GEM
       lint_roller (~> 1.1)
       rubocop (>= 1.89.0, < 2.0)
       rubocop-ast (>= 1.47.1, < 2.0)
-    rubocop-rails (2.38.0)
+    rubocop-rails (2.39.0)
       activesupport (>= 4.2.0)
       lint_roller (~> 1.1)
       rack (>= 1.1)
-      rubocop (>= 1.89.0, < 2.0)
+      rubocop (>= 1.92.0, < 2.0)
       rubocop-ast (>= 1.44.0, < 2.0)
     rubocop-rspec (3.12.0)
       lint_roller (~> 1.1)
@@ -631,7 +631,7 @@ CHECKSUMS
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
   overcommit (0.76.0) sha256=199e992e54c9b5447f2a2f0737e6b1af2a381c4261767249aa88a6e076c27c60
   paper_trail (17.1.0) sha256=c7beca9413afacf317bb11582a9f245897971f65cd49e314132737a9e8846721
-  parallel (2.3.1) sha256=3cec4d2f5dadff562e50599f1f36cab8742e14c346bfc6404fbf645369532bca
+  parallel (2.4.0) sha256=50c46bd8e945ba20f51dc47e3ae0aae87f20b48125dd5752b6183a0e4d00f350
   parser (3.3.14.0) sha256=62f8f76af7b919425ee2d811880e9dcb8011ab40bfd59970dfb583141697e58f
   pdf-core (0.10.0) sha256=0a5d101e2063c01e3f941e1ee47cbb97f1adfc1395b58372f4f65f1300f3ce91
   pp (0.6.4) sha256=dfcb0fce700c41456265922884f9fe195d7fbb0674a3578e6c0f69588e82b570
@@ -674,7 +674,7 @@ CHECKSUMS
   rubocop-capybara (3.1.0) sha256=1712900b04178272b643f7bffa385f7b1d157c4f83a0ad502ae10690e18f5096
   rubocop-factory_bot (2.28.0) sha256=4b17fc02124444173317e131759d195b0d762844a71a29fe8139c1105d92f0cb
   rubocop-performance (1.27.0) sha256=eeeb1374d062a368ee1c787b70eb0b0cc4b184cb1f8565f424760946146d61ce
-  rubocop-rails (2.38.0) sha256=6e2b7c532efa95e3050371bec20b8f5b025662acead8bc70ee31f0e3e6fa2f06
+  rubocop-rails (2.39.0) sha256=caa8dbe1bbb6e1b33229a349fbc71693ef9a3fbd6c9145eb9a14f3ca69bb352a
   rubocop-rspec (3.12.0) sha256=9bf1287a3e731cb1d56737d1c85cc12684491a92d1893ab5ec493651d0d153ab
   rubocop-rspec_rails (2.34.0) sha256=eb2ae1ff2ff35c62bd3e8a455f1ac213bbdbe8db7e80a2f5b069504940479f9d
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
